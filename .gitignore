@@ -1,0 +1,25 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.bak.*
+~$*
+*.log
+*.zip
+*.7z
+*.rar
+
+# Build / output artifacts
+__pycache__/
+*.pyc
+*.out
+*.gerber
+*.drl
